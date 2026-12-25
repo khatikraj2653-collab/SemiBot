@@ -1,0 +1,5 @@
+# Only what the unit tests import; versions match the main requirements.txt.
+langchain-core==1.4.8
+langchain-openai==1.3.3
+python-dotenv==1.2.2
+pytest
